@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>submitBox</class>
+ <widget class="QDialog" name="submitBox">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>687</width>
+    <height>658</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>40</y>
+     <width>241</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+
+	color: rgb(0, 0, 0);
+	font: 700 italic 23pt &quot;Segoe UI&quot;;
+
+	
+}</string>
+   </property>
+   <property name="text">
+    <string>Fee Submit</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="line_amount">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>340</y>
+     <width>381</width>
+     <height>31</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>180</y>
+     <width>221</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+
+	color: rgb(221, 221, 221);
+	background-color: rgb(49, 49, 49);
+	font: 600 italic 17pt &quot;Segoe UI&quot;;
+
+
+}</string>
+   </property>
+   <property name="text">
+    <string> Enter Student ID</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>320</y>
+     <width>221</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+
+	color: rgb(221, 221, 221);
+	background-color: rgb(49, 49, 49);
+	font: 600 italic 17pt &quot;Segoe UI&quot;;
+
+
+}</string>
+   </property>
+   <property name="text">
+    <string> Enter Amount</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_confirm">
+   <property name="geometry">
+    <rect>
+     <x>450</x>
+     <y>460</y>
+     <width>211</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+
+background-color: rgb(255, 255, 255);
+color: rgb(0, 0, 0);
+	font: 600 15pt &quot;Segoe UI&quot;;
+	
+
+}</string>
+   </property>
+   <property name="text">
+    <string>Confirm Payment</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="line_id">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>200</y>
+     <width>381</width>
+     <height>31</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

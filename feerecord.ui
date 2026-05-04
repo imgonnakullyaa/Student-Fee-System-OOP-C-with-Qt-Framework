@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>feeRecord</class>
+ <widget class="QDialog" name="feeRecord">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>672</width>
+    <height>772</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>11</x>
+     <y>84</y>
+     <width>651</width>
+     <height>611</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QHeaderView::section{
+
+background-color: rgb(65, 65, 65);
+
+
+color: rgb(255, 255, 255);
+}
+</string>
+   </property>
+   <attribute name="horizontalHeaderCascadingSectionResizes">
+    <bool>false</bool>
+   </attribute>
+   <attribute name="horizontalHeaderDefaultSectionSize">
+    <number>163</number>
+   </attribute>
+   <column>
+    <property name="text">
+     <string>Student ID</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Total Fee</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Paid Amount</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Remaining</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QPushButton" name="btn_close">
+   <property name="geometry">
+    <rect>
+     <x>560</x>
+     <y>720</y>
+     <width>101</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{
+
+background-color: rgb(255, 255, 255);
+color: rgb(0, 0, 0);
+	font: 600 15pt &quot;Segoe UI&quot;;
+	
+
+}</string>
+   </property>
+   <property name="text">
+    <string>Close</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>20</y>
+     <width>271</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+
+	color: rgb(0, 0, 0);
+	font: 700 italic 23pt &quot;Segoe UI&quot;;
+
+	
+}</string>
+   </property>
+   <property name="text">
+    <string>Student Record</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
